@@ -1,2 +1,2 @@
 Welcome to the SOEN-422-Micromobility-Project wiki!
-Here's our first attempt.
+- First attempt: https://github.com/leonlolleonlol/SOEN-422-Micromobility-Project/wiki/First-attempt
