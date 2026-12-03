@@ -1,5 +1,5 @@
 First attempt on 12-02 9:07
-Camera lidar server IMU working
-Whats next: gps integration and downlink
+- Camera lidar server IMU working
+- Whats next: gps integration and downlink
 
 [esp32s3cam](https://liveconcordia-my.sharepoint.com/:v:/g/personal/l_kojak_live_concordia_ca/IQDB-doe8bOCTLN1shPzHJw1AVXA9ft35piWX1PPpCrI-zA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0EsOWh)
