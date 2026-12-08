@@ -1,4 +1,4 @@
-First attempt on 12-02 9:07
+Here's our Part 1 on 12-02 9:07PM
 - Camera lidar server IMU working
 - Whats next: gps integration and downlink
 
