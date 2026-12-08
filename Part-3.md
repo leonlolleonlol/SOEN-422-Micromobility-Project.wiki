@@ -1,2 +1,2 @@
 Here's our Part 3 on 12-07 8:30PM  
-OLED display: [https://liveconcordia-my.sharepoint.com/:f:/g/personal/l_kojak_live_concordia_ca/IgBWEDqMpASWTpveBbAAnDqgAdRPdJ9W1Exezj1-xNkNU9c?e=goRJO7](https://liveconcordia-my.sharepoint.com/:f:/g/personal/l_kojak_live_concordia_ca/IgBWEDqMpASWTpveBbAAnDqgAdRPdJ9W1Exezj1-xNkNU9c?e=goRJO7)
+- OLED display: [https://liveconcordia-my.sharepoint.com/:f:/g/personal/l_kojak_live_concordia_ca/IgBWEDqMpASWTpveBbAAnDqgAdRPdJ9W1Exezj1-xNkNU9c?e=goRJO7](https://liveconcordia-my.sharepoint.com/:f:/g/personal/l_kojak_live_concordia_ca/IgBWEDqMpASWTpveBbAAnDqgAdRPdJ9W1Exezj1-xNkNU9c?e=goRJO7)
