@@ -1,4 +1,4 @@
-Here's our second attempt on 12-06 9:00 PM:
+Here's our part 2 on 12-06 9:00 PM:
 - Camera feed + map:
 [https://liveconcordia-my.sharepoint.com/:f:/g/personal/l_kojak_live_concordia_ca/IgB3PmKZ4FWPTLgvEK1xs8IaAYV-4GfxIQu7rIC7EhVUO0o?e=gLT7wz](https://liveconcordia-my.sharepoint.com/:f:/g/personal/l_kojak_live_concordia_ca/IgB3PmKZ4FWPTLgvEK1xs8IaAYV-4GfxIQu7rIC7EhVUO0o?e=gLT7wz)
 - Explanation vids and demo:
