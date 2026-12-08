@@ -1,4 +1,5 @@
-Welcome to the SOEN-422-Micromobility-Project wiki! We have recorded footage to show our progress through 3 parts:
+Welcome to the SOEN-422-Micromobility-Project wiki!  
+We have recorded footage to show our progress through 3 parts:
 - Part 1: https://github.com/leonlolleonlol/SOEN-422-Micromobility-Project/wiki/Part-1
 - Part 2: https://github.com/leonlolleonlol/SOEN-422-Micromobility-Project/wiki/Part-2
 - Part 3: https://github.com/leonlolleonlol/SOEN-422-Micromobility-Project/wiki/Part-3
